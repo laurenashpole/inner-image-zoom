@@ -63,6 +63,7 @@ const Product = () => {
             sm: 'calc(var(--mantine-spacing-xxl) - var(--mantine-spacing-lg))',
             md: 'calc(var(--mantine-spacing-xxxl) - var(--mantine-spacing-lg))',
           }}
+          align="flex-start"
         >
           <Title order={2} size="h1">
             Perfect for product pages

@@ -130,6 +130,12 @@ const Header = ({ activeLink, ...burgerProps }) => {
 
             <NavAnchor label="Demos" href="/demos" activeLink={activeLink} />
 
+            <NavAnchor
+              label="Integrations"
+              href="/integrations"
+              activeLink={activeLink}
+            />
+
             {/* TODO: Create support page */}
             <NavAnchor
               label="Support"
