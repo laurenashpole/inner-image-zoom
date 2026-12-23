@@ -16,8 +16,9 @@ const IntegrationsView = () => (
 
         <Text maw="600">
           Inner Image Zoom will always be free to install and set up on your
-          own. But, if you&apos;d prefer, easier, code-free solutions are
-          available are available for at a small price.
+          own. But, if you&apos;d prefer an easier, code-free solution, those
+          are available too for a low price. Currently, only Shopify is
+          supported but others will be coming soon.
         </Text>
       </Stack>
     </Section>
