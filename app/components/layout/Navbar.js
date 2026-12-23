@@ -49,6 +49,15 @@ const Navbar = ({ activeLink }) => (
       />
     </ListItem>
 
+    <ListItem>
+      <NavAnchor
+        label="Integrations"
+        href="/integrations"
+        activeLink={activeLink}
+        iconPosition="after"
+      />
+    </ListItem>
+
     {/* TODO: Create support page */}
     <ListItem>
       <NavAnchor

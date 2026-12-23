@@ -1,0 +1,33 @@
+.root {
+  background: var(--mantine-color-green-4);
+  color: var(--mantine-color-body);
+}
+
+:where([data-mantine-color-scheme='dark']) .root {
+  background: var(--mantine-color-green-8);
+  --mantine-color-text: var(--mantine-color-light-4);
+}
+
+.root a {
+  height: 100%;
+  border: 1px solid var(--mantine-color-text);
+  color: var(--mantine-color-text);
+  border-radius: 0.5rem;
+  transition: all 0.15s linear;
+  display: block;
+}
+
+.root a:hover {
+  background: var(--mantine-color-text);
+  color: var(--mantine-color-green-4);
+}
+
+:where([data-mantine-color-scheme='dark']) .root a {
+  border: 1px solid var(--mantine-color-light-0);
+  color: var(--mantine-color-light-0);
+}
+
+:where([data-mantine-color-scheme='dark']) .root a:hover {
+  background: var(--mantine-color-light-0);
+  color: var(--mantine-color-green-8);
+}

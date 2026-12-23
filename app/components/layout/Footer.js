@@ -77,6 +77,18 @@ const Footer = () => {
 
           <ListItem>
             <Anchor
+              component={NextLink}
+              href="/integrations"
+              c="light.1"
+              size="sm"
+              fw={600}
+            >
+              Integrations
+            </Anchor>
+          </ListItem>
+
+          <ListItem>
+            <Anchor
               href="https://github.com/laurenashpole/inner-image-zoom/issues"
               c="light.1"
               size="sm"
