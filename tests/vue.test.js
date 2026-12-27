@@ -88,6 +88,16 @@ describe('vue-inner-image-zoom', () => {
     });
   });
 
+  describe('unmount', () => {
+    it('does not throw when the zoom image loads after unmount', async () => {
+      const vm = innerImageZoom({ zoomPreload: true });
+      const zoomImg = app.querySelector('.iiz__zoom-img');
+      vm.$.appContext.app.unmount();
+      expect(vm.$refs.img).to.not.exist;
+      expect(() => vm.handleLoad({ target: zoomImg })).to.not.throw();
+    });
+  });
+
   describe('zoom in', () => {
     describe('render', () => {
       it('renders the zoomed image on mouse enter', async () => {
