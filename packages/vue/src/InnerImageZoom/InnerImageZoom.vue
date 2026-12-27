@@ -276,6 +276,10 @@ export default defineComponent({
       }
     },
     handleLoad(e) {
+      if (!this.$refs.img) {
+        return;
+      }
+
       const scaledDimensions = getScaledDimensions(e.target, this.zoomScale);
 
       this.imgProps.zoomImg = e.target;
